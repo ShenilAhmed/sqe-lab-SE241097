@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.sqelab.lab05.ShoppingCartTest
+-------------------------------------------------------------------------------
+Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.395 s -- in com.sqelab.lab05.ShoppingCartTest
